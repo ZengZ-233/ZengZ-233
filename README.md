@@ -12,7 +12,6 @@
     @@@@@@@@     @@@@@@@@     @@@@@@@@  
 
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3500&pause=1000&color=8C43EA&vCenter=true&width=300&height=40&lines=Hi+there+%F0%9F%91%8B%F0%9F%8F%BB;I'm+ZZZ)](https://git.io/typing-svg)
 
 
 
@@ -21,8 +20,8 @@
 - 😀 Team up with me
 
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&duration=2000&pause=1000&color=8C43EA&vCenter=true&width=300&height=40&lines=Hi+there+%F0%9F%91%8B%F0%9F%8F%BB;I'm+ZZZ!)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&duration=2000&pause=1000&color=FF6B8B&vCenter=true&width=500&height=60&lines=ZZZ!;请多关照(よろしくお願いします！))](https://github.com/DenverCoder1/readme-typing-svg)
 
 
 ### 🛠 Tech Stack | 技术栈
