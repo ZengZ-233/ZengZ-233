@@ -42,15 +42,3 @@
 [![Kamio-Misuzu's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kamio-Misuzu&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kamio-Misuzu&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
-### 🤝 Connect with Me | 联系方式
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](1176017541@qq.com)
-<a href="https://space.bilibili.com/34160150" target="_blank">
-  <img src="https://img.shields.io/badge/Bilibili-下北泽虹夏-00A1D6?style=flat&logo=bilibili&logoColor=white" alt="Bilibili">
-</a>
-
-### 访客人数
-<a href="https://github.com/Kamio-Misuzu" target="_blank" rel="noopener noreferrer"
-   style="display: inline-flex; align-items: center; text-decoration: none; font-weight: bold; color: #333;">
-    <img src="https://count.kjchmc.cn/get/@-Mouse-Pointer-Beautification?theme=asoul" >
-</a>
-
