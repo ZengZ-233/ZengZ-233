@@ -39,6 +39,6 @@
 ![Astro](https://img.shields.io/badge/-Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
 
 ### 📊 GitHub Stats
-[![Kamio-Misuzu's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kamio-Misuzu&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kamio-Misuzu&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![ZengZ-233's GitHub stats](https://github-readme-stats.vercel.app/api?username=ZengZ-233&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ZengZ-233&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
