@@ -1,23 +1,7 @@
-    @@@@@@@@     @@@@@@@@     @@@@@@@@    
-          @            @            @     
-         @@           @@           @@     
-         @            @            @      
-        @@           @@           @@      
-       @@           @@           @@       
-       @            @            @        
-      @@           @@           @@        
-     @@           @@           @@         
-     @            @            @          
-    @@           @@           @@          
-    @@@@@@@@     @@@@@@@@     @@@@@@@@  
-
-
-
-
-
 ### ⛄︎ About Me | 关于我
 - ❤ Forever Love GJM
 - 😀 Team up with me
+- ✨[Me](https://zengz-233.github.io/about/)
 
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&duration=2000&pause=1000&color=8C43EA&vCenter=true&width=300&height=40&lines=Hi+there+%F0%9F%91%8B%F0%9F%8F%BB;I'm+ZZZ!)](https://git.io/typing-svg)
@@ -38,7 +22,7 @@
 ![Vue](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Astro](https://img.shields.io/badge/-Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
 
-### 📊 GitHub Stats
-[![ZengZ-233's GitHub stats](https://github-readme-stats.vercel.app/api?username=ZengZ-233&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ZengZ-233&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+### 📊 GitHub Stats | Github状态
 
+[![ZengZ-233's GitHub stats](https://github-stats-extended.vercel.app/api?username=ZengZ-233&show_icons=true&theme=radical)](https://github.com/stats-organization/github-stats-extended)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=ZengZ-233&layout=compact&theme=radical)](https://github.com/stats-organization/github-stats-extended)
